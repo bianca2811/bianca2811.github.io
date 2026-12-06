@@ -1,9 +1,9 @@
 export const URLS = {
   cv: {
     cvBOS:
-      "https://raw.githubusercontent.com/bianca2811/bianca2811/385fe0aab03b0afb99200325674365e2dad8a177/Perfil.jpg",
+      "https://github.com/bianca2811/bianca2811/blob/db722d8aa33b6676e8050de21bb4ba05a950dd5a/CV_Bianca_2026.pdf",
     cvDocumentado:
-      "https://raw.githubusercontent.com/bianca2811/bianca2811/385fe0aab03b0afb99200325674365e2dad8a177/Perfil.jpg",
+      "https://github.com/bianca2811/bianca2811/blob/db722d8aa33b6676e8050de21bb4ba05a950dd5a/CV_Bianca_Documentado.pdf",
   },
 
   certificados: {
@@ -70,8 +70,10 @@ export const URLS = {
   },
 
   contacto: {
-    github: "https://github.com/bianca2811/bianca2811",
-    linkedin: "https://www.linkedin.com/in/bianca-orihuela-sanchez-103b77131",
+    github:
+      "https://github.com/bianca2811",
+    linkedin: 
+      "https://www.linkedin.com/in/bianca-orihuela-sanchez-103b77131",
     whatsapp:
       "https://wa.me/51926990522?text=Hola%20Bianca%2C%20vi%20tu%20portafolio%20y%20quisiera%20contactarte.",
     correo:
