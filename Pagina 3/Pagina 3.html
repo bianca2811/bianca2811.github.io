@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bianca Orihuela — Portafolio Hacker Terminal</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'primary': '#4ADE80',
+            'on-primary': '#052E16',
+            'primary-container': '#16A34A',
+            'on-primary-container': '#F0FDF4',
+            'secondary': '#22D3EE',
+            'on-secondary': '#083344',
+            'secondary-container': '#0891B2',
+            'on-secondary-container': '#ECFEFF',
+            'tertiary': '#C084FC',
+            'on-tertiary': '#2E1065',
+            'success': '#4ADE80',
+            'background': '#070A08',
+            'surface': '#070A08',
+            'surface-container-lowest': '#040605',
+            'surface-container-low': '#0D1310',
+            'surface-container': '#121A15',
+            'surface-container-high': '#18231C',
+            'on-surface': '#E5E7EB',
+            'on-surface-variant': '#9CA3AF',
+            'outline': '#6B7280',
+            'outline-variant': '#1F2E26',
+          },
+          fontFamily: {
+            'display': ['"Space Mono"', 'monospace'],
+            'headline': ['"Space Mono"', 'monospace'],
+            'title': ['"Space Mono"', 'monospace'],
+            'body': ['"Ubuntu"', 'sans-serif'],
+            'label': ['"Space Mono"', 'monospace'],
+          },
+          fontSize: {
+            'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+            'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.3px', fontWeight: '700' }],
+            'headline-lg': ['30px', { lineHeight: '38px', letterSpacing: '-0.2px', fontWeight: '700' }],
+            'headline-md': ['20px', { lineHeight: '26px', fontWeight: '700' }],
+            'title-md': ['16px', { lineHeight: '22px', fontWeight: '700' }],
+            'body-lg': ['16px', { lineHeight: '26px', fontWeight: '400' }],
+            'body-md': ['14px', { lineHeight: '22px', fontWeight: '400' }],
+            'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.3px', fontWeight: '700' }],
+            'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+            'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '400' }],
+          },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="./Pagina%203.css">
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Terminal Header -->
+    <header class="hud-header">
+      <div class="max-w-[1200px] mx-auto px-6 md:px-8 h-16 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-4">
+          <a href="#software" class="flex items-center gap-2 text-on-surface hover:text-primary transition-colors">
+            <span class="material-symbols-outlined text-primary text-[22px]" aria-hidden="true">terminal</span>
+            <span class="font-label text-label-lg tracking-wider">root@bianca:~#</span>
+          </a>
+          <span class="hidden lg:inline-flex items-center gap-1 px-2 py-1 rounded-sm bg-surface-container-low border border-outline-variant text-primary font-label text-label-sm">
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check_circle</span>
+            <span>[STATUS: DISPONIBLE]</span>
+          </span>
+        </div>
+
+        <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-6">
+          <a href="../Pagina%201/Pagina%201.html" class="font-label text-label-md text-on-surface-variant hover:text-primary transition-colors">01. ./perfil</a>
+          <a href="../Pagina%202/Pagina%202.html" class="font-label text-label-md text-on-surface-variant hover:text-primary transition-colors">02. ./proyectos</a>
+          <a href="Pagina%203.html" class="font-label text-label-md text-primary border-b-2 border-primary pb-1">03. ./stack_y_contacto</a>
+        </nav>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <a data-url-cv="cvBOS" href="#" target="_blank" rel="noopener noreferrer" class="hud-btn inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded bg-primary text-on-primary hover:bg-secondary transition-colors">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">description</span>
+            <span class="font-label text-label-md">cat cv.pdf</span>
+          </a>
+          <a data-url-cv="cvDocumentado" href="#" target="_blank" rel="noopener noreferrer" class="hud-btn inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded bg-surface-container text-primary border border-primary/60 hover:border-secondary hover:text-secondary transition-colors">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">folder_open</span>
+            <span class="font-label text-label-md">cat cvDoc.pdf</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-[1200px] w-full mx-auto px-6 md:px-8 py-12 flex flex-col gap-12">
+
+      <!-- COMPACT TERMINAL BANNER -->
+      <section class="bg-surface-container-low border border-outline-variant rounded p-6 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="flex items-center gap-6">
+          <div class="w-20 h-20 rounded overflow-hidden border border-primary/50 bg-surface-container-lowest shrink-0">
+            <img data-url-img="iconoPag3" src="" alt="Emblema Hacker Terminal" class="w-full h-full object-cover">
+          </div>
+          <div class="flex flex-col gap-1">
+            <span class="font-label text-label-sm text-primary">[0x00] // STACK TÉCNICO &amp; CONEXIÓN</span>
+            <h1 class="font-display text-display-lg-mobile md:text-headline-lg text-on-surface">Software, Cursos y Contacto</h1>
+            <p class="font-body text-body-md text-on-surface-variant max-w-prose">
+              Herramientas de desarrollo, electrónica, diseño y datos, certificaciones académicas y canales directos de contacto.
+            </p>
+          </div>
+        </div>
+        <a href="../Pagina%201/Pagina%201.html" class="inline-flex items-center justify-center gap-2 px-6 py-2 rounded bg-surface-container text-primary border border-outline-variant hover:border-primary transition-colors shrink-0">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+          <span class="font-label text-label-md">Volver al Perfil</span>
+        </a>
+      </section>
+
+      <!-- SOFTWARE & HERRAMIENTAS -->
+      <section id="software" class="flex flex-col gap-6">
+        <div class="flex flex-col gap-1 border-b border-outline-variant pb-4">
+          <span class="font-label text-label-sm text-primary">[0x01] // STACK DE HERRAMIENTAS</span>
+          <h2 class="font-headline text-headline-lg text-on-surface">Software y Plataformas</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+          <div class="bg-surface-container-low border border-outline-variant rounded p-6 flex flex-col gap-4">
+            <header class="flex items-center justify-between border-b border-outline-variant pb-3">
+              <h3 class="font-title text-title-md text-primary">Desarrollo &amp; Código</h3>
+              <span class="material-symbols-outlined text-primary text-[20px]" aria-hidden="true">code</span>
+            </header>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-2 py-1 rounded-sm bg-surface-container-high border border-outline-variant font-label text-label-sm text-on-surface">Python</span>
+              <span class="px-2 py-1 rounded-sm bg-surface-container-high border border-outline-variant font-label text-label-sm text-on-surface">C#</span>
+              <span class="px-2 py-1 rounded-sm bg-surface-container-high border border-outline-variant font-label text-label-sm text-on-surface">C / C++</span>
+              <span class="px-2 py-1 rounded-sm bg-surface-container-high border border-outline-variant font-label text-label-sm text-on-surface">JavaScript</span>
+              <span class="px-2 py-1 rounded-sm bg-surface-container-high border border-outline-variant font-label text-label-sm text-on-surface">HTML / CSS</span>
+              <span class="px-2 py-1 rounded-sm bg-surface-container-high border border-outline-variant font-label text-label-sm text-on-surface">Visual Studio Code</span>
+              <span class="px-2 py-1 rounded-sm bg-surface-container-high border border-outline-variant font-label text-label-sm text-on-surface">Git &amp; GitHub</span>
+            </div>
+          </div>
+
+          <div class="bg-surface-container-low border border-outline-variant rounded p-6 flex flex-col gap-4">
+            <header class="flex items-center justify-between border-b border-outline-variant pb-3">
+              <h3 class="font-title text-title-md text-secondary">Electrónica &amp; Sistemas</h3>
+              <span class="material-symbols-outlined text-secondary text-[20px]" aria-hidden="true">developer_board</span>
+            </header>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-2 py-1 rounded-sm bg-surface-container-high border border-outline-variant font-label text-label-sm text-on-surface">Arduino</span>
+              <span class="px-2 py-1 rounded-sm bg-surface-container-high border border-outline-variant font-label text-label-sm text-on-surface">PICs</span>
+              <span class="px-2 py-1 rounded-sm bg-surface-container-high border border-outline-variant font-label text-label-sm text-on-surface">Instrumentación Industrial</span>
+              <span class="px-2 py-1 rounded-sm bg-surface-container-high border border-outline-variant font-label text-label-sm text-on-surface">Soporte Técnico</span>
+              <span class="px-2 py-1 rounded-sm bg-surface-container-high border border-outline-variant font-label text-label-sm text-on-surface">VirtualBox</span>
+            </div>
+          </div>
+
+          <div class="bg-surface-container-low border border-outline-variant rounded p-6 flex flex-col gap-4">
+            <header class="flex items-center justify-between border-b border-outline-variant pb-3">
+              <h3 class="font-title text-title-md text-tertiary">UI/UX, Datos &amp; Gestión</h3>
+              <span class="material-symbols-outlined text-tertiary text-[20px]" aria-hidden="true">database</span>
+            </header>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-2 py-1 rounded-sm bg-surface-container-high border border-outline-variant font-label text-label-sm text-on-surface">Figma</span>
+              <span class="px-2 py-1 rounded-sm bg-surface-container-high border border-outline-variant font-label text-label-sm text-on-surface">SQL / MySQL</span>
+              <span class="px-2 py-1 rounded-sm bg-surface-container-high border border-outline-variant font-label text-label-sm text-on-surface">Power BI</span>
+              <span class="px-2 py-1 rounded-sm bg-surface-container-high border border-outline-variant font-label text-label-sm text-on-surface">Excel</span>
+              <span class="px-2 py-1 rounded-sm bg-surface-container-high border border-outline-variant font-label text-label-sm text-on-surface">Word</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CURSOS Y CERTIFICACIONES CON FILTRO Y BOTONES -->
+      <section id="cursos" class="flex flex-col gap-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-outline-variant pb-4">
+          <div class="flex flex-col gap-1">
+            <span class="font-label text-label-sm text-tertiary">[0x02] // CERTIFICACIONES</span>
+            <h2 class="font-headline text-headline-lg text-on-surface">Cursos y Especializaciones</h2>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Filtrar cursos por institución">
+            <button type="button" data-filter="all" aria-pressed="true" class="course-filter-btn course-filter-btn--active inline-flex items-center px-4 py-1.5 rounded-sm border font-label text-label-md transition-colors">
+              <span>Todos (<span id="all-courses-count">0</span>)</span>
+            </button>
+            <button type="button" data-filter="cisco" aria-pressed="false" class="course-filter-btn course-filter-btn--idle inline-flex items-center px-4 py-1.5 rounded-sm border font-label text-label-md transition-colors">
+              <span>Cisco</span>
+            </button>
+            <button type="button" data-filter="netzun" aria-pressed="false" class="course-filter-btn course-filter-btn--idle inline-flex items-center px-4 py-1.5 rounded-sm border font-label text-label-md transition-colors">
+              <span>Netzun</span>
+            </button>
+            <button type="button" data-filter="otros" aria-pressed="false" class="course-filter-btn course-filter-btn--idle inline-flex items-center px-4 py-1.5 rounded-sm border font-label text-label-md transition-colors">
+              <span>Otros</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="bg-surface-container-low border border-outline-variant rounded p-6">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+
+            <!-- OTROS -->
+            <a data-provider="otros" data-url-href="isilEthicalHacking" href="#" target="_blank" rel="noopener noreferrer" class="course-item bg-surface-container border border-outline-variant rounded p-4 flex items-center justify-between gap-3 hover:border-tertiary transition-colors">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-10 h-10 rounded bg-surface-container-high flex items-center justify-center text-tertiary shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified</span>
+                </div>
+                <div class="flex flex-col gap-0.5 min-w-0">
+                  <span class="font-label text-label-sm text-tertiary">ISIL</span>
+                  <span class="font-body text-body-md text-on-surface truncate">Ethical Hacking y Ciberseguridad</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-tertiary text-[18px] shrink-0" aria-hidden="true">open_in_new</span>
+            </a>
+
+            <a data-provider="otros" data-url-href="cticUniMachineLearningIa" href="#" target="_blank" rel="noopener noreferrer" class="course-item bg-surface-container border border-outline-variant rounded p-4 flex items-center justify-between gap-3 hover:border-tertiary transition-colors">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-10 h-10 rounded bg-surface-container-high flex items-center justify-center text-tertiary shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified</span>
+                </div>
+                <div class="flex flex-col gap-0.5 min-w-0">
+                  <span class="font-label text-label-sm text-tertiary">CTIC UNI</span>
+                  <span class="font-body text-body-md text-on-surface truncate">Machine Learning con Python + IA</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-tertiary text-[18px] shrink-0" aria-hidden="true">open_in_new</span>
+            </a>
+
+            <a data-provider="otros" data-url-href="aluraLatamCSharp" href="#" target="_blank" rel="noopener noreferrer" class="course-item bg-surface-container border border-outline-variant rounded p-4 flex items-center justify-between gap-3 hover:border-tertiary transition-colors">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-10 h-10 rounded bg-surface-container-high flex items-center justify-center text-tertiary shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified</span>
+                </div>
+                <div class="flex flex-col gap-0.5 min-w-0">
+                  <span class="font-label text-label-sm text-tertiary">ALURA LATAM</span>
+                  <span class="font-body text-body-md text-on-surface truncate">C# Conociendo el lenguaje</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-tertiary text-[18px] shrink-0" aria-hidden="true">open_in_new</span>
+            </a>
+
+            <a data-provider="otros" data-url-href="pcLeticiaSoporteCelulares" href="#" target="_blank" rel="noopener noreferrer" class="course-item bg-surface-container border border-outline-variant rounded p-4 flex items-center justify-between gap-3 hover:border-tertiary transition-colors">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-10 h-10 rounded bg-surface-container-high flex items-center justify-center text-tertiary shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified</span>
+                </div>
+                <div class="flex flex-col gap-0.5 min-w-0">
+                  <span class="font-label text-label-sm text-tertiary">PC LETICIA</span>
+                  <span class="font-body text-body-md text-on-surface truncate">Soporte técnico de celulares</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-tertiary text-[18px] shrink-0" aria-hidden="true">open_in_new</span>
+            </a>
+
+            <!-- NETZUN -->
+            <a data-provider="netzun" data-url-href="netzunPowerBiIntermedioAvanzado" href="#" target="_blank" rel="noopener noreferrer" class="course-item bg-surface-container border border-outline-variant rounded p-4 flex items-center justify-between gap-3 hover:border-primary transition-colors">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-10 h-10 rounded bg-surface-container-high flex items-center justify-center text-primary shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified</span>
+                </div>
+                <div class="flex flex-col gap-0.5 min-w-0">
+                  <span class="font-label text-label-sm text-primary">NETZUN</span>
+                  <span class="font-body text-body-md text-on-surface truncate">Power BI Intermedio-Avanzado</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-primary text-[18px] shrink-0" aria-hidden="true">open_in_new</span>
+            </a>
+
+            <a data-provider="netzun" data-url-href="netzunPowerBiBasico" href="#" target="_blank" rel="noopener noreferrer" class="course-item bg-surface-container border border-outline-variant rounded p-4 flex items-center justify-between gap-3 hover:border-primary transition-colors">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-10 h-10 rounded bg-surface-container-high flex items-center justify-center text-primary shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified</span>
+                </div>
+                <div class="flex flex-col gap-0.5 min-w-0">
+                  <span class="font-label text-label-sm text-primary">NETZUN</span>
+                  <span class="font-body text-body-md text-on-surface truncate">Power BI Básico</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-primary text-[18px] shrink-0" aria-hidden="true">open_in_new</span>
+            </a>
+
+            <a data-provider="netzun" data-url-href="netzunExcelIntermedio" href="#" target="_blank" rel="noopener noreferrer" class="course-item bg-surface-container border border-outline-variant rounded p-4 flex items-center justify-between gap-3 hover:border-primary transition-colors">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-10 h-10 rounded bg-surface-container-high flex items-center justify-center text-primary shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified</span>
+                </div>
+                <div class="flex flex-col gap-0.5 min-w-0">
+                  <span class="font-label text-label-sm text-primary">NETZUN</span>
+                  <span class="font-body text-body-md text-on-surface truncate">Excel Intermedio</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-primary text-[18px] shrink-0" aria-hidden="true">open_in_new</span>
+            </a>
+
+            <a data-provider="netzun" data-url-href="netzunExcelBasico" href="#" target="_blank" rel="noopener noreferrer" class="course-item bg-surface-container border border-outline-variant rounded p-4 flex items-center justify-between gap-3 hover:border-primary transition-colors">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-10 h-10 rounded bg-surface-container-high flex items-center justify-center text-primary shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified</span>
+                </div>
+                <div class="flex flex-col gap-0.5 min-w-0">
+                  <span class="font-label text-label-sm text-primary">NETZUN</span>
+                  <span class="font-body text-body-md text-on-surface truncate">Excel Básico</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-primary text-[18px] shrink-0" aria-hidden="true">open_in_new</span>
+            </a>
+
+            <!-- CISCO -->
+            <a data-provider="cisco" data-url-href="ciscoCEssentials2" href="#" target="_blank" rel="noopener noreferrer" class="course-item bg-surface-container border border-outline-variant rounded p-4 flex items-center justify-between gap-3 hover:border-secondary transition-colors">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-10 h-10 rounded bg-surface-container-high flex items-center justify-center text-secondary shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified</span>
+                </div>
+                <div class="flex flex-col gap-0.5 min-w-0">
+                  <span class="font-label text-label-sm text-secondary">CISCO</span>
+                  <span class="font-body text-body-md text-on-surface truncate">C Essentials 2</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-secondary text-[18px] shrink-0" aria-hidden="true">open_in_new</span>
+            </a>
+
+            <a data-provider="cisco" data-url-href="ciscoCcnaRedes" href="#" target="_blank" rel="noopener noreferrer" class="course-item bg-surface-container border border-outline-variant rounded p-4 flex items-center justify-between gap-3 hover:border-secondary transition-colors">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-10 h-10 rounded bg-surface-container-high flex items-center justify-center text-secondary shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified</span>
+                </div>
+                <div class="flex flex-col gap-0.5 min-w-0">
+                  <span class="font-label text-label-sm text-secondary">CISCO</span>
+                  <span class="font-body text-body-md text-on-surface truncate">CCNA Introducción a las redes</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-secondary text-[18px] shrink-0" aria-hidden="true">open_in_new</span>
+            </a>
+
+            <a data-provider="cisco" data-url-href="ciscoPython1" href="#" target="_blank" rel="noopener noreferrer" class="course-item bg-surface-container border border-outline-variant rounded p-4 flex items-center justify-between gap-3 hover:border-secondary transition-colors">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-10 h-10 rounded bg-surface-container-high flex items-center justify-center text-secondary shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified</span>
+                </div>
+                <div class="flex flex-col gap-0.5 min-w-0">
+                  <span class="font-label text-label-sm text-secondary">CISCO</span>
+                  <span class="font-body text-body-md text-on-surface truncate">Fundamentos de Python 1</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-secondary text-[18px] shrink-0" aria-hidden="true">open_in_new</span>
+            </a>
+
+            <a data-provider="cisco" data-url-href="ciscoPython2" href="#" target="_blank" rel="noopener noreferrer" class="course-item bg-surface-container border border-outline-variant rounded p-4 flex items-center justify-between gap-3 hover:border-secondary transition-colors">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-10 h-10 rounded bg-surface-container-high flex items-center justify-center text-secondary shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified</span>
+                </div>
+                <div class="flex flex-col gap-0.5 min-w-0">
+                  <span class="font-label text-label-sm text-secondary">CISCO</span>
+                  <span class="font-body text-body-md text-on-surface truncate">Fundamentos de Python 2</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-secondary text-[18px] shrink-0" aria-hidden="true">open_in_new</span>
+            </a>
+
+            <a data-provider="cisco" data-url-href="ciscoPython3" href="#" target="_blank" rel="noopener noreferrer" class="course-item bg-surface-container border border-outline-variant rounded p-4 flex items-center justify-between gap-3 hover:border-secondary transition-colors">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-10 h-10 rounded bg-surface-container-high flex items-center justify-center text-secondary shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified</span>
+                </div>
+                <div class="flex flex-col gap-0.5 min-w-0">
+                  <span class="font-label text-label-sm text-secondary">CISCO</span>
+                  <span class="font-body text-body-md text-on-surface truncate">Fundamentos de Python 3</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-secondary text-[18px] shrink-0" aria-hidden="true">open_in_new</span>
+            </a>
+
+            <a data-provider="cisco" data-url-href="ciscoHtmlEssentials" href="#" target="_blank" rel="noopener noreferrer" class="course-item bg-surface-container border border-outline-variant rounded p-4 flex items-center justify-between gap-3 hover:border-secondary transition-colors">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-10 h-10 rounded bg-surface-container-high flex items-center justify-center text-secondary shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified</span>
+                </div>
+                <div class="flex flex-col gap-0.5 min-w-0">
+                  <span class="font-label text-label-sm text-secondary">CISCO</span>
+                  <span class="font-body text-body-md text-on-surface truncate">HTML Essentials</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-secondary text-[18px] shrink-0" aria-hidden="true">open_in_new</span>
+            </a>
+
+            <a data-provider="cisco" data-url-href="ciscoIot1" href="#" target="_blank" rel="noopener noreferrer" class="course-item bg-surface-container border border-outline-variant rounded p-4 flex items-center justify-between gap-3 hover:border-secondary transition-colors">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-10 h-10 rounded bg-surface-container-high flex items-center justify-center text-secondary shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified</span>
+                </div>
+                <div class="flex flex-col gap-0.5 min-w-0">
+                  <span class="font-label text-label-sm text-secondary">CISCO</span>
+                  <span class="font-body text-body-md text-on-surface truncate">Introducción al IoT 1</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-secondary text-[18px] shrink-0" aria-hidden="true">open_in_new</span>
+            </a>
+
+            <a data-provider="cisco" data-url-href="ciscoIot2" href="#" target="_blank" rel="noopener noreferrer" class="course-item bg-surface-container border border-outline-variant rounded p-4 flex items-center justify-between gap-3 hover:border-secondary transition-colors">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-10 h-10 rounded bg-surface-container-high flex items-center justify-center text-secondary shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified</span>
+                </div>
+                <div class="flex flex-col gap-0.5 min-w-0">
+                  <span class="font-label text-label-sm text-secondary">CISCO</span>
+                  <span class="font-body text-body-md text-on-surface truncate">Introducción al IoT 2</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-secondary text-[18px] shrink-0" aria-hidden="true">open_in_new</span>
+            </a>
+
+            <a data-provider="cisco" data-url-href="ciscoLinuxUnhatched" href="#" target="_blank" rel="noopener noreferrer" class="course-item bg-surface-container border border-outline-variant rounded p-4 flex items-center justify-between gap-3 hover:border-secondary transition-colors">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-10 h-10 rounded bg-surface-container-high flex items-center justify-center text-secondary shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified</span>
+                </div>
+                <div class="flex flex-col gap-0.5 min-w-0">
+                  <span class="font-label text-label-sm text-secondary">CISCO</span>
+                  <span class="font-body text-body-md text-on-surface truncate">Linux Unhatched</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-secondary text-[18px] shrink-0" aria-hidden="true">open_in_new</span>
+            </a>
+
+            <a data-provider="cisco" data-url-href="ciscoPartnerClaC" href="#" target="_blank" rel="noopener noreferrer" class="course-item bg-surface-container border border-outline-variant rounded p-4 flex items-center justify-between gap-3 hover:border-secondary transition-colors">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-10 h-10 rounded bg-surface-container-high flex items-center justify-center text-secondary shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified</span>
+                </div>
+                <div class="flex flex-col gap-0.5 min-w-0">
+                  <span class="font-label text-label-sm text-secondary">CISCO</span>
+                  <span class="font-body text-body-md text-on-surface truncate">Partner CLA: Programming Essentials in C</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-secondary text-[18px] shrink-0" aria-hidden="true">open_in_new</span>
+            </a>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTÁCTATE CONMIGO -->
+      <section id="contacto" class="flex flex-col gap-6">
+        <div class="flex flex-col gap-1 border-b border-outline-variant pb-4">
+          <span class="font-label text-label-sm text-primary">[0x03] // PING &amp; SSH</span>
+          <h2 class="font-headline text-headline-lg text-on-surface">Contáctate Conmigo</h2>
+        </div>
+
+        <div class="bg-surface-container-low border border-outline-variant rounded p-6 flex flex-col gap-6">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <a data-url-contact="correo" href="#" class="bg-surface-container border border-outline-variant rounded p-4 flex items-center gap-4 hover:border-tertiary transition-colors">
+              <div class="w-10 h-10 rounded bg-surface-container-high flex items-center justify-center text-tertiary shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">mail</span>
+              </div>
+              <div class="flex flex-col gap-0.5 min-w-0">
+                <span class="font-label text-label-sm text-tertiary">CORREO ELECTRÓNICO</span>
+                <span class="font-body text-body-md text-on-surface truncate">valeria_28125@hotmail.com</span>
+              </div>
+            </a>
+
+            <a data-url-contact="whatsapp" href="#" target="_blank" rel="noopener noreferrer" class="bg-surface-container border border-outline-variant rounded p-4 flex items-center gap-4 hover:border-primary transition-colors">
+              <div class="w-10 h-10 rounded bg-surface-container-high flex items-center justify-center text-primary shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">call</span>
+              </div>
+              <div class="flex flex-col gap-0.5">
+                <span class="font-label text-label-sm text-primary">TELÉFONO / WHATSAPP</span>
+                <span class="font-body text-body-md text-on-surface tabular-nums">+51 926990522</span>
+              </div>
+            </a>
+
+            <a data-url-contact="github" href="#" target="_blank" rel="noopener noreferrer" class="bg-surface-container border border-outline-variant rounded p-4 flex items-center gap-4 hover:border-primary transition-colors">
+              <div class="w-10 h-10 rounded bg-surface-container-high flex items-center justify-center text-primary shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">code</span>
+              </div>
+              <div class="flex flex-col gap-0.5">
+                <span class="font-label text-label-sm text-primary">GITHUB</span>
+                <span class="font-body text-body-md text-on-surface">bianca2811</span>
+              </div>
+            </a>
+
+            <a data-url-contact="linkedin" href="#" target="_blank" rel="noopener noreferrer" class="bg-surface-container border border-outline-variant rounded p-4 flex items-center gap-4 hover:border-tertiary transition-colors">
+              <div class="w-10 h-10 rounded bg-surface-container-high flex items-center justify-center text-tertiary shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">badge</span>
+              </div>
+              <div class="flex flex-col gap-0.5">
+                <span class="font-label text-label-sm text-tertiary">LINKEDIN</span>
+                <span class="font-body text-body-md text-on-surface">bianca orihuela</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="hud-footer">
+      <div class="max-w-[1200px] mx-auto px-6 md:px-8 flex flex-col sm:flex-row items-center justify-between gap-2">
+        <span class="font-label text-label-sm text-outline">CYBER TERMINAL EDITION // BIANCA ORIHUELA</span>
+        <span class="font-label text-label-sm text-outline tabular-nums">LIMA, PERÚ · <span data-current-year>2026</span></span>
+      </div>
+    </footer>
+  </div>
+
+  <div id="copy-toast" class="hud-toast hidden" role="status" aria-live="polite">
+    <span class="material-symbols-outlined text-primary text-[18px]" aria-hidden="true">check_circle</span>
+    <span id="copy-toast-text" class="font-label text-label-md">Copiado</span>
+  </div>
+
+  <div id="info-modal" class="hud-modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="hud-modal__box">
+      <div class="hud-modal__header">
+        <div class="flex flex-col gap-1">
+          <span id="modal-eyebrow" class="font-label text-label-sm text-primary">CREDENCIAL</span>
+          <h3 id="modal-title" class="font-headline text-headline-md text-on-surface">Título</h3>
+        </div>
+        <button type="button" data-close-modal aria-label="Cerrar" class="hud-modal__close">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <p id="modal-body" class="font-body text-body-md text-on-surface-variant"></p>
+      <div class="hud-modal__footer">
+        <button type="button" data-close-modal class="hud-btn px-6 py-2 rounded bg-primary text-on-primary font-label text-label-md">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./Pagina%203.js"></script>
+</body>
+</html>

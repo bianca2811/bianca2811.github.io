@@ -1,0 +1,42 @@
+@import "../Componente/header/header.css";
+@import "../Componente/footer/footer.css";
+@import "../Componente/botones/botones.css";
+@import "../Componente/modal/modal.css";
+@import "../Componente/toast/toast.css";
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+.course-filter-btn {
+  cursor: pointer;
+}
+
+.course-filter-btn--active {
+  background-color: #22C55E;
+  color: #052E16;
+  border-color: #22C55E;
+}
+
+.course-filter-btn--idle {
+  background-color: #0D1310;
+  color: #9CA3AF;
+  border-color: #1F2E26;
+}
+
+.course-filter-btn--idle:hover {
+  border-color: #4ADE80;
+  color: #4ADE80;
+}
+
+.course-item--hidden {
+  display: none;
+}

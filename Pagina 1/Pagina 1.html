@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bianca Orihuela — Portafolio Iron Man HUD</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'primary': '#7DD3FC',
+            'on-primary': '#082F49',
+            'primary-container': '#0369A1',
+            'on-primary-container': '#F0F9FF',
+            'secondary': '#F4A8B8',
+            'on-secondary': '#3B0A18',
+            'secondary-container': '#EAA4B4',
+            'on-secondary-container': '#260510',
+            'tertiary': '#F87171',
+            'on-tertiary': '#450A0A',
+            'success': '#4ADE80',
+            'background': '#0B0E17',
+            'surface': '#0B0E17',
+            'surface-container-lowest': '#070910',
+            'surface-container-low': '#131824',
+            'surface-container': '#1A2030',
+            'surface-container-high': '#222A3E',
+            'on-surface': '#E2E8F0',
+            'on-surface-variant': '#B6C2D2',
+            'outline': '#94A3B8',
+            'outline-variant': '#2B364E',
+          },
+          fontFamily: {
+            'display': ['"Chakra Petch"', 'sans-serif'],
+            'headline': ['"Chakra Petch"', 'sans-serif'],
+            'title': ['"Chakra Petch"', 'sans-serif'],
+            'body': ['"Ubuntu"', 'sans-serif'],
+            'label': ['"Space Mono"', 'monospace'],
+          },
+          fontSize: {
+            'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+            'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.3px', fontWeight: '700' }],
+            'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.2px', fontWeight: '700' }],
+            'headline-md': ['22px', { lineHeight: '28px', fontWeight: '600' }],
+            'title-md': ['18px', { lineHeight: '24px', fontWeight: '600' }],
+            'body-lg': ['16px', { lineHeight: '26px', fontWeight: '400' }],
+            'body-md': ['14px', { lineHeight: '22px', fontWeight: '400' }],
+            'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.3px', fontWeight: '700' }],
+            'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+            'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '400' }],
+          }
+        }
+      }
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Space+Grotesk:wght@600;700&family=Space+Mono:wght@400;700&family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="./Pagina%201.css">
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col stark-hud-grid">
+
+    <header class="hud-header">
+      <div class="max-w-[1200px] mx-auto px-6 md:px-8 h-16 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-4">
+          <a href="#perfil" class="flex items-center gap-2 text-on-surface hover:text-primary transition-colors">
+            <span class="material-symbols-outlined text-primary text-[22px]" aria-hidden="true">radar</span>
+            <span class="font-label text-label-lg tracking-wider">STARK.HUD // BIANCA</span>
+          </a>
+          <span class="hidden lg:inline-flex items-center gap-1 px-2 py-1 rounded-sm bg-surface-container-low border border-secondary/40 text-secondary font-label text-label-sm">
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">bolt</span>
+            <span>ARC_CORE · DISPONIBLE</span>
+          </span>
+        </div>
+
+        <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-6">
+          <a href="Pagina%201.html" class="font-label text-label-md text-primary border-b-2 border-primary pb-1">01. Perfil &amp; Patente</a>
+          <a href="../Pagina%202/Pagina%202.html" class="font-label text-label-md text-on-surface-variant hover:text-primary transition-colors">02. Proyectos &amp; Trayectoria</a>
+          <a href="../Pagina%203/Pagina%203.html" class="font-label text-label-md text-on-surface-variant hover:text-primary transition-colors">03. Stack &amp; Contacto</a>
+        </nav>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <a data-url-cv="cvBOS" href="#" target="_blank" rel="noopener noreferrer" class="hud-btn hud-btn--primary inline-flex items-center gap-1.5">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">description</span>
+            <span>Res cv</span>
+          </a>
+          <a data-url-cv="cvDocumentado" href="#" target="_blank" rel="noopener noreferrer" class="hud-btn inline-flex items-center gap-1.5 px-3.5 py-2 rounded bg-surface-container text-primary border border-primary/50 hover:border-secondary hover:text-secondary transition-colors font-label text-label-md">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">folder_open</span>
+            <span>Res cvDoc</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-[1200px] w-full mx-auto px-6 md:px-8 py-12 flex flex-col gap-12">
+
+      <section id="perfil" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        <div class="lg:col-span-8 ironman-hero-card bg-surface-container-low border border-outline-variant rounded-md p-8 flex flex-col justify-between gap-6">
+          <div class="flex flex-col gap-4">
+            <div class="flex items-center gap-2 text-secondary">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">precision_manufacturing</span>
+              <span class="font-label text-label-md">MARK-VII TELEMETRY // ING. DE SISTEMAS &amp; ELECTRÓNICA</span>
+            </div>
+
+            <div class="flex items-center gap-4">
+              <div class="profile-avatar-circle">
+                <img data-url-img="perfil" src="" alt="Foto de perfil de Bianca Orihuela">
+              </div>
+              <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+                Bianca Orihuela
+              </h1>
+            </div>
+
+            <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+              Estudiante de 7mo ciclo de Ingeniería de Sistemas Computacionales y profesional técnica en Electrónica Industrial. Me destaco por mi sentido de responsabilidad, capacidad de adaptación y compromiso para aportar soluciones eficaces en desarrollo de software, soporte técnico y automatización.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4 border-t border-outline-variant">
+            <div class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-outline">UBICACIÓN</span>
+              <span class="font-body text-body-md text-on-surface">Rímac, Lima</span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-outline">CICLO ACTUAL</span>
+              <span class="font-body text-body-md text-on-surface">7mo Ciclo · UPN</span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-outline">OBJETIVO</span>
+              <span class="font-body text-body-md text-on-surface">Practicante Preprof.</span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-outline">DISPONIBILIDAD</span>
+              <span class="font-body text-body-md text-on-surface tabular-nums">Horario Flexible · 25a</span>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-4">
+            <a href="../Pagina%202/Pagina%202.html" class="hud-btn hud-btn--primary px-6 py-3 text-label-lg">
+              <span>Ver Proyectos y Trayectoria</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+            <a href="../Pagina%203/Pagina%203.html" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-surface-container text-secondary border border-secondary/40 hover:border-secondary transition-colors font-label text-label-lg">
+              <span>Ver Stack y Contacto</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="lg:col-span-4 ironman-telemetry-card bg-surface-container-low border border-outline-variant rounded-md p-6 flex flex-col justify-between gap-4">
+          <div class="flex items-center justify-between border-b border-outline-variant pb-2">
+            <span class="font-label text-label-sm text-primary">HUD // ARC_TELEMETRY</span>
+            <span class="font-label text-label-sm text-secondary tabular-nums">UNIT: BO-2811</span>
+          </div>
+
+          <div class="ironman-arc-frame">
+            <img data-url-img="iconoPag1" src="" alt="Emblema HUD de telemetría Arc-Reactor">
+          </div>
+
+          <div class="flex flex-col gap-2 pt-2 border-t border-outline-variant">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-label text-label-sm text-outline">NÚCLEO</span>
+              <span class="font-label text-label-md text-on-surface">Software &amp; Hardware</span>
+            </div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-label text-label-sm text-outline">PATENTE</span>
+              <span class="font-label text-label-md text-secondary">Solicitud 2026 (UPN)</span>
+            </div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-label text-label-sm text-outline">ESTADO</span>
+              <span class="font-label text-label-md text-primary">Altamente Responsable</span>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="reconocimiento" class="flex flex-col gap-6">
+        <div class="flex flex-col gap-1 border-b border-outline-variant pb-4">
+          <span class="font-label text-label-sm text-secondary">HUD_01 // INNOVACIÓN PATENTADA</span>
+          <h2 class="font-headline text-headline-lg text-on-surface">Reconocimientos Destacados</h2>
+        </div>
+
+        <article class="bg-surface-container-low border border-secondary/60 rounded-md p-6 flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded bg-surface-container-high border border-secondary/50 flex items-center justify-center text-secondary shrink-0">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">workspace_premium</span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-secondary">SOLICITUD DE PATENTE 2026 — UNIVERSIDAD PRIVADA DEL NORTE</span>
+              <h3 class="font-title text-title-md text-on-surface">Pastillero electrónico con alerta programable y confirmación de toma</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Un proyecto de innovación tecnológica enfocado en salud y soporte asistido.</p>
+            </div>
+          </div>
+          <a data-url-href="patenteUpn" href="#" target="_blank" rel="noopener noreferrer" class="hud-btn hud-btn--secondary shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">open_in_new</span>
+            <span>Ver Certificado</span>
+          </a>
+        </article>
+
+        <article class="bg-surface-container-low border border-primary/60 rounded-md p-6 flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded bg-surface-container-high border border-primary/50 flex items-center justify-center text-primary shrink-0">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">military_tech</span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-primary">KWIA · KOREA INTERNATIONAL WOMEN'S INVENTION EXPOSITION (2026)</span>
+              <h3 class="font-title text-title-md text-on-surface">Bronze Prize — Electronic pillbox dispenser with programmable alert and dose confirmation</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Reconocimiento internacional otorgado en Corea (July 18, 2026) por el invento de pastillero electrónico inteligente.</p>
+            </div>
+          </div>
+          <a data-url-href="kwiaBronze" href="#" target="_blank" rel="noopener noreferrer" class="hud-btn hud-btn--primary shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">open_in_new</span>
+            <span>Ver Certificado</span>
+          </a>
+        </article>
+      </section>
+
+      <section id="idiomas" class="flex flex-col gap-6">
+        <div class="flex flex-col gap-1 border-b border-outline-variant pb-4">
+          <span class="font-label text-label-sm text-secondary">HUD_02 // COMUNICACIÓN</span>
+          <h2 class="font-headline text-headline-lg text-on-surface">Idiomas</h2>
+        </div>
+
+        <div class="bg-surface-container-low border border-outline-variant rounded-md p-6 grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div class="flex flex-col gap-2">
+            <div class="flex items-center justify-between">
+              <span class="font-body text-body-md text-on-surface">Español (Nativo)</span>
+              <span class="font-label text-label-md text-success tabular-nums">100%</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-surface-container-high overflow-hidden">
+              <div class="h-full bg-success rounded-full w-full"></div>
+            </div>
+          </div>
+          <div class="flex flex-col gap-2">
+            <div class="flex items-center justify-between">
+              <span class="font-body text-body-md text-on-surface">Inglés (Básico)</span>
+              <span class="font-label text-label-md text-primary tabular-nums">25%</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-surface-container-high overflow-hidden">
+              <div class="h-full bg-primary-container rounded-full w-1/4"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <a href="../Pagina%202/Pagina%202.html" class="bg-surface-container-low border border-outline-variant rounded-md p-6 flex items-center justify-between gap-4 hover:border-secondary transition-colors">
+          <div class="flex flex-col gap-1">
+            <span class="font-label text-label-sm text-secondary">PÁGINA 02 // BATMAN WAYNETECH</span>
+            <h3 class="font-title text-title-md text-on-surface">Proyectos, Experiencia y Educación</h3>
+          </div>
+          <span class="material-symbols-outlined text-secondary text-[24px]" aria-hidden="true">arrow_forward</span>
+        </a>
+        <a href="../Pagina%203/Pagina%203.html" class="bg-surface-container-low border border-outline-variant rounded-md p-6 flex items-center justify-between gap-4 hover:border-primary transition-colors">
+          <div class="flex flex-col gap-1">
+            <span class="font-label text-label-sm text-primary">PÁGINA 03 // HACKER TERMINAL</span>
+            <h3 class="font-title text-title-md text-on-surface">Software, Cursos y Contacto Directo</h3>
+          </div>
+          <span class="material-symbols-outlined text-primary text-[24px]" aria-hidden="true">arrow_forward</span>
+        </a>
+      </section>
+
+    </main>
+
+    <footer class="hud-footer">
+      <div class="max-w-[1200px] mx-auto px-6 md:px-8 flex flex-col sm:flex-row items-center justify-between gap-2">
+        <span class="font-label text-label-sm text-outline">STARK HUD EDITION // BIANCA ORIHUELA</span>
+        <span class="font-label text-label-sm text-outline tabular-nums">LIMA, PERÚ · <span data-current-year>2026</span></span>
+      </div>
+    </footer>
+  </div>
+
+  <div id="copy-toast" class="hud-toast hidden" role="status" aria-live="polite">
+    <span class="material-symbols-outlined text-primary text-[18px]" aria-hidden="true">check_circle</span>
+    <span id="copy-toast-text" class="font-label text-label-md">Copiado</span>
+  </div>
+
+  <div id="info-modal" class="hud-modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="hud-modal__box">
+      <div class="hud-modal__header">
+        <div class="flex flex-col gap-1">
+          <span id="modal-eyebrow" class="font-label text-label-sm text-primary">CREDENCIAL</span>
+          <h3 id="modal-title" class="font-headline text-headline-md text-on-surface">Título</h3>
+        </div>
+        <button type="button" data-close-modal aria-label="Cerrar" class="hud-modal__close">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <p id="modal-body" class="font-body text-body-md text-on-surface-variant"></p>
+      <div class="hud-modal__footer">
+        <button type="button" data-close-modal class="hud-btn hud-btn--primary">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./Pagina%201.js"></script>
+</body>
+</html>

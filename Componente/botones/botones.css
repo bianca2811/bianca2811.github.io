@@ -1,0 +1,34 @@
+.hud-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 6px;
+  font-family: "Space Mono", monospace;
+  font-size: 12px;
+  font-weight: 700;
+  transition: background-color 120ms ease-out, color 120ms ease-out, border-color 120ms ease-out;
+  cursor: pointer;
+}
+
+.hud-btn--primary {
+  padding: 8px 16px;
+  background-color: var(--hud-primary-container, #0369A1);
+  color: var(--hud-on-primary-container, #F0F9FF);
+}
+
+.hud-btn--primary:hover {
+  background-color: var(--hud-primary, #7DD3FC);
+  color: #082F49;
+}
+
+.hud-btn--secondary {
+  padding: 8px 24px;
+  background-color: var(--hud-secondary-container, #EAA4B4);
+  color: var(--hud-on-secondary-container, #260510);
+}
+
+.hud-btn--secondary:hover {
+  background-color: var(--hud-secondary, #F4A8B8);
+  color: #3B0A18;
+}

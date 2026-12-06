@@ -1,0 +1,80 @@
+@import "../Componente/header/header.css";
+@import "../Componente/footer/footer.css";
+@import "../Componente/botones/botones.css";
+@import "../Componente/modal/modal.css";
+@import "../Componente/toast/toast.css";
+
+:root {
+  --hud-primary: #7DD3FC;
+  --hud-primary-container: #0369A1;
+  --hud-on-primary-container: #F0F9FF;
+  --hud-secondary: #F4A8B8;
+  --hud-secondary-container: #EAA4B4;
+  --hud-on-secondary-container: #260510;
+  --hud-bg-lowest: #070910;
+  --hud-bg-low: #131824;
+  --hud-bg-card: #1A2030;
+  --hud-bg-high: #222A3E;
+  --hud-border: #2B364E;
+  --hud-text: #E2E8F0;
+  --hud-text-muted: #B6C2D2;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+.stark-hud-grid {
+  background-image: radial-gradient(rgba(125, 211, 252, 0.08) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.ironman-hero-card {
+  border-top: 2px solid var(--hud-primary);
+}
+
+.ironman-telemetry-card {
+  border-top: 2px solid var(--hud-secondary);
+}
+
+.profile-avatar-circle {
+  width: 64px;
+  height: 64px;
+  border-radius: 9999px;
+  overflow: hidden;
+  flex-shrink: 0;
+  border: 2px solid var(--hud-primary);
+  background-color: var(--hud-bg-lowest);
+}
+
+.profile-avatar-circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ironman-arc-frame {
+  position: relative;
+  overflow: hidden;
+  border-radius: 6px;
+  border: 1px solid rgba(125, 211, 252, 0.4);
+  background-color: var(--hud-bg-lowest);
+  aspect-ratio: 1 / 1;
+  max-height: 15rem;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.ironman-arc-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

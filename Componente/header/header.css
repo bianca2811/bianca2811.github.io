@@ -1,0 +1,7 @@
+.hud-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background-color: var(--hud-bg-lowest, #070910);
+  border-bottom: 1px solid var(--hud-border, #2B364E);
+}

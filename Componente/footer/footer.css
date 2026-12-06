@@ -1,0 +1,6 @@
+.hud-footer {
+  background-color: var(--hud-bg-lowest, #070910);
+  border-top: 1px solid var(--hud-border, #2B364E);
+  padding-top: 24px;
+  padding-bottom: 96px;
+}

@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bianca Orihuela — Portafolio Batman WayneTech</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'primary': '#E2E8F0',
+            'on-primary': '#0F172A',
+            'primary-container': '#CBD5E1',
+            'on-primary-container': '#090A0D',
+            'secondary': '#FACC15',
+            'on-secondary': '#422006',
+            'secondary-container': '#CA8A04',
+            'on-secondary-container': '#FEFCE8',
+            'tertiary': '#C084FC',
+            'on-tertiary': '#2E1065',
+            'tertiary-container': '#7E22CE',
+            'on-tertiary-container': '#FAF5FF',
+            'success': '#4ADE80',
+            'background': '#090A0D',
+            'surface': '#090A0D',
+            'surface-container-lowest': '#050608',
+            'surface-container-low': '#111318',
+            'surface-container': '#181B22',
+            'surface-container-high': '#222630',
+            'on-surface': '#E2E8F0',
+            'on-surface-variant': '#94A3B8',
+            'outline': '#94A3B8',
+            'outline-variant': '#272B36',
+          },
+          borderRadius: {
+            'sm': '2px',
+            'DEFAULT': '4px',
+            'md': '6px',
+            'lg': '8px',
+            'full': '9999px',
+          },
+          spacing: {
+            'gutter-xs': '4px',
+            'gutter-sm': '8px',
+            'gutter-md': '16px',
+            'gutter-lg': '24px',
+            'gutter-xl': '32px',
+            'section': '48px',
+            'page-margin': '32px',
+          },
+          fontFamily: {
+            'display': ['"Space Grotesk"', 'sans-serif'],
+            'headline': ['"Space Grotesk"', 'sans-serif'],
+            'title': ['"Space Grotesk"', 'sans-serif'],
+            'body': ['"Ubuntu"', 'sans-serif'],
+            'label': ['"Space Mono"', 'monospace'],
+          },
+          fontSize: {
+            'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '700' }],
+            'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+            'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.4px', fontWeight: '600' }],
+            'headline-md': ['22px', { lineHeight: '28px', fontWeight: '600' }],
+            'title-md': ['18px', { lineHeight: '24px', fontWeight: '600' }],
+            'body-lg': ['16px', { lineHeight: '26px', fontWeight: '400' }],
+            'body-md': ['14px', { lineHeight: '22px', fontWeight: '400' }],
+            'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.3px', fontWeight: '700' }],
+            'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+            'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '400' }],
+          },
+          transitionDuration: { 'state-change': '120ms' },
+          transitionTimingFunction: { 'state-change': 'ease-out' },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Space+Mono:wght@400;700&family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="./Pagina%202.css">
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Batcomputer Navigation -->
+    <header class="hud-header">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg md:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <a href="#proyectos" class="flex items-center gap-gutter-sm text-on-surface hover:text-secondary transition-colors">
+            <span class="material-symbols-outlined text-secondary text-[22px]" aria-hidden="true">security</span>
+            <span class="font-label text-label-lg tracking-wider">WAYNE.TECH // BIANCA</span>
+          </a>
+          <span class="hidden lg:inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-sm bg-surface-container-low border border-outline-variant text-secondary font-label text-label-sm">
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">verified_user</span>
+            <span>DOSSIER_2811 · DISPONIBLE</span>
+          </span>
+        </div>
+
+        <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="../Pagina%201/Pagina%201.html" class="font-label text-label-md text-on-surface-variant hover:text-secondary transition-colors">01. Perfil &amp; Patente</a>
+          <a href="Pagina%202.html" class="font-label text-label-md text-secondary border-b-2 border-secondary pb-1">02. Proyectos &amp; Trayectoria</a>
+          <a href="../Pagina%203/Pagina%203.html" class="font-label text-label-md text-on-surface-variant hover:text-secondary transition-colors">03. Stack &amp; Contacto</a>
+        </nav>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <a data-url-cv="cvBOS" href="#" target="_blank" rel="noopener noreferrer" class="hud-btn inline-flex items-center justify-center gap-1.5 px-gutter-md py-gutter-sm rounded bg-secondary text-on-secondary hover:bg-primary transition-colors">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">description</span>
+            <span class="font-label text-label-md">Exp cv</span>
+          </a>
+          <a data-url-cv="cvDocumentado" href="#" target="_blank" rel="noopener noreferrer" class="hud-btn inline-flex items-center justify-center gap-1.5 px-gutter-md py-gutter-sm rounded bg-surface-container text-secondary border border-secondary/60 hover:border-tertiary hover:text-tertiary transition-colors">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">folder_open</span>
+            <span class="font-label text-label-md">Exp cvDoc</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-[1200px] w-full mx-auto px-gutter-lg md:px-page-margin py-section flex flex-col gap-section">
+
+      <!-- COMPACT WAYNETECH BANNER -->
+      <section class="wayne-banner-card bg-surface-container-low border border-outline-variant rounded p-gutter-lg flex flex-col md:flex-row items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-lg">
+          <div class="w-20 h-20 rounded overflow-hidden border border-tertiary/50 bg-surface-container-lowest shrink-0">
+            <img data-url-img="iconoPag2" src="" alt="Emblema WayneTech Batcomputer" class="w-full h-full object-cover">
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-tertiary">WAYNETECH // EXPEDIENTE PROFESIONAL</span>
+            <h1 class="font-display text-display-lg-mobile md:text-headline-lg text-on-surface">Proyectos y Trayectoria</h1>
+            <p class="font-body text-body-md text-on-surface-variant max-w-prose">
+              Registro de sistemas desarrollados, experiencia laboral comprobada y formación académica en Sistemas y Electrónica Industrial.
+            </p>
+          </div>
+        </div>
+        <a href="../Pagina%203/Pagina%203.html" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-surface-container text-secondary border border-outline-variant hover:border-tertiary hover:text-tertiary transition-colors shrink-0">
+          <span class="font-label text-label-md">Ir a Stack &amp; Contacto</span>
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+        </a>
+      </section>
+
+      <!-- PROYECTOS -->
+      <section id="proyectos" class="flex flex-col gap-gutter-lg">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md border-b border-outline-variant pb-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-secondary">CASE_01 // OPERACIONES Y DESARROLLO</span>
+            <h2 class="font-headline text-headline-lg text-on-surface">Proyectos Destacados</h2>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filtrar proyectos">
+            <button type="button" data-filter="all" aria-pressed="true" class="filter-btn filter-btn--active inline-flex items-center px-gutter-md py-gutter-xs rounded-sm border">
+              <span class="font-label text-label-md">Todos (<span id="all-projects-count">0</span>)</span>
+            </button>
+            <button type="button" data-filter="software" aria-pressed="false" class="filter-btn filter-btn--idle inline-flex items-center px-gutter-md py-gutter-xs rounded-sm border">
+              <span class="font-label text-label-md">Software</span>
+            </button>
+            <button type="button" data-filter="uiux" aria-pressed="false" class="filter-btn filter-btn--idle inline-flex items-center px-gutter-md py-gutter-xs rounded-sm border">
+              <span class="font-label text-label-md">UI/UX</span>
+            </button>
+            <button type="button" data-filter="hardware" aria-pressed="false" class="filter-btn filter-btn--idle inline-flex items-center px-gutter-md py-gutter-xs rounded-sm border">
+              <span class="font-label text-label-md">Hardware &amp; IoT</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+          <article data-category="hardware" class="project-card bg-surface-container-low border border-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md hover:border-secondary transition-colors h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-secondary">HARDWARE &amp; FIRMWARE // PATENTE 2026</span>
+                  <h3 class="font-title text-title-md text-on-surface">Pastillero Electrónico Inteligente</h3>
+                </div>
+                <span class="material-symbols-outlined text-secondary text-[22px]" aria-hidden="true">memory</span>
+              </header>
+              <p class="font-body text-body-md text-on-surface-variant">Sistema embebido con alerta programable y confirmación de toma enfocado en salud y soporte asistido. Solicitud de Patente 2026 en la UPN.</p>
+              <div class="flex flex-wrap gap-gutter-xs">
+                <span class="px-gutter-sm py-gutter-xs rounded-sm bg-surface-container-high border border-outline-variant font-label text-label-sm text-on-surface-variant">Arduino</span>
+                <span class="px-gutter-sm py-gutter-xs rounded-sm bg-surface-container-high border border-outline-variant font-label text-label-sm text-on-surface-variant">PIC C</span>
+                <span class="px-gutter-sm py-gutter-xs rounded-sm bg-surface-container-high border border-outline-variant font-label text-label-sm text-on-surface-variant">Electrónica</span>
+              </div>
+            </div>
+            <footer class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-md text-on-surface">Desarrolladora de Hardware/Firmware</span>
+              <a data-url-href="patenteUpn" href="#" target="_blank" rel="noopener noreferrer" class="font-label text-label-md text-secondary hover:underline">Ver Patente</a>
+            </footer>
+          </article>
+
+          <article data-category="software" class="project-card bg-surface-container-low border border-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md hover:border-tertiary transition-colors h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-tertiary">FULLSTACK // ARCHITECTURE</span>
+                  <h3 class="font-title text-title-md text-on-surface">Sistema-Tickets</h3>
+                </div>
+                <span class="material-symbols-outlined text-tertiary text-[22px]" aria-hidden="true">confirmation_number</span>
+              </header>
+              <p class="font-body text-body-md text-on-surface-variant">Plataforma integral para gestión de incidencias, asignación de prioridades y trazabilidad de soporte técnico de extremo a extremo.</p>
+              <div class="flex flex-wrap gap-gutter-xs">
+                <span class="px-gutter-sm py-gutter-xs rounded-sm bg-surface-container-high border border-outline-variant font-label text-label-sm text-on-surface-variant">C#</span>
+                <span class="px-gutter-sm py-gutter-xs rounded-sm bg-surface-container-high border border-outline-variant font-label text-label-sm text-on-surface-variant">SQL</span>
+                <span class="px-gutter-sm py-gutter-xs rounded-sm bg-surface-container-high border border-outline-variant font-label text-label-sm text-on-surface-variant">Fullstack</span>
+              </div>
+            </div>
+            <footer class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-md text-on-surface">Programadora Fullstack</span>
+              <a data-url-href="github" href="#" target="_blank" rel="noopener noreferrer" class="font-label text-label-sm text-tertiary hover:underline">github.com/bianca2811</a>
+            </footer>
+          </article>
+
+          <article data-category="software" class="project-card bg-surface-container-low border border-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md hover:border-tertiary transition-colors h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-tertiary">WEB // FRONTEND</span>
+                  <h3 class="font-title text-title-md text-on-surface">Lunorion</h3>
+                </div>
+                <span class="material-symbols-outlined text-tertiary text-[22px]" aria-hidden="true">language</span>
+              </header>
+              <p class="font-body text-body-md text-on-surface-variant">Desarrollo de interfaz web moderna orientada a rendimiento, estructura modular de componentes y experiencia de usuario responsiva.</p>
+              <div class="flex flex-wrap gap-gutter-xs">
+                <span class="px-gutter-sm py-gutter-xs rounded-sm bg-surface-container-high border border-outline-variant font-label text-label-sm text-on-surface-variant">Frontend</span>
+                <span class="px-gutter-sm py-gutter-xs rounded-sm bg-surface-container-high border border-outline-variant font-label text-label-sm text-on-surface-variant">HTML / CSS / JS</span>
+              </div>
+            </div>
+            <footer class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-md text-on-surface">Programadora Frontend</span>
+              <a data-url-href="github" href="#" target="_blank" rel="noopener noreferrer" class="font-label text-label-sm text-tertiary hover:underline">github.com/bianca2811</a>
+            </footer>
+          </article>
+
+          <article data-category="uiux" class="project-card bg-surface-container-low border border-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md hover:border-tertiary transition-colors h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-tertiary">DESIGN SYSTEM // UI/UX</span>
+                  <h3 class="font-title text-title-md text-on-surface">SG_Calibrix_Frontend</h3>
+                </div>
+                <span class="material-symbols-outlined text-tertiary text-[22px]" aria-hidden="true">design_services</span>
+              </header>
+              <p class="font-body text-body-md text-on-surface-variant">Diseño de interfaz, arquitectura de flujos de usuario y prototipado interactivo para sistema de gestión operativa.</p>
+              <div class="flex flex-wrap gap-gutter-xs">
+                <span class="px-gutter-sm py-gutter-xs rounded-sm bg-surface-container-high border border-outline-variant font-label text-label-sm text-on-surface-variant">Figma</span>
+                <span class="px-gutter-sm py-gutter-xs rounded-sm bg-surface-container-high border border-outline-variant font-label text-label-sm text-on-surface-variant">UI/UX</span>
+                <span class="px-gutter-sm py-gutter-xs rounded-sm bg-surface-container-high border border-outline-variant font-label text-label-sm text-on-surface-variant">Prototipado</span>
+              </div>
+            </div>
+            <footer class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-md text-on-surface">Diseñadora UI/UX</span>
+              <a data-url-href="github" href="#" target="_blank" rel="noopener noreferrer" class="font-label text-label-sm text-tertiary hover:underline">github.com/bianca2811</a>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- EXPERIENCIA & EDUCACIÓN -->
+      <section id="trayectoria" class="flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs border-b border-outline-variant pb-gutter-md">
+          <span class="font-label text-label-sm text-secondary">CASE_02 // EXPEDIENTE VERIFICADO</span>
+          <h2 class="font-headline text-headline-lg text-on-surface">Experiencia Laboral y Educación</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+          <div class="bg-surface-container-low border border-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-md">
+            <header class="flex items-center justify-between border-b border-outline-variant pb-gutter-sm">
+              <h3 class="font-headline text-headline-md text-on-surface">Experiencia Laboral</h3>
+              <span class="material-symbols-outlined text-secondary text-[22px]" aria-hidden="true">work</span>
+            </header>
+            <div class="flex flex-col gap-gutter-md">
+              <div class="p-gutter-md rounded bg-surface-container border border-outline-variant flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <h4 class="font-title text-title-md text-on-surface">Teleperformance Perú SAC</h4>
+                  <span class="font-label text-label-sm text-secondary tabular-nums shrink-0 whitespace-nowrap">2026</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface-variant">OP Customer Expert I</p>
+                <a data-url-href="teleperformance" href="#" target="_blank" rel="noopener noreferrer" class="self-start font-label text-label-sm text-secondary hover:underline mt-gutter-xs">Ver Constancia</a>
+              </div>
+              <div class="p-gutter-md rounded bg-surface-container border border-outline-variant flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <h4 class="font-title text-title-md text-on-surface">Colegio Politécnico Nacional del Callao</h4>
+                  <span class="font-label text-label-sm text-secondary tabular-nums shrink-0 whitespace-nowrap">2020</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface-variant">Técnico de Mantenimiento e Instalaciones</p>
+                <a data-url-href="colegioPolitecnico" href="#" target="_blank" rel="noopener noreferrer" class="self-start font-label text-label-sm text-secondary hover:underline mt-gutter-xs">Ver Constancia</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-surface-container-low border border-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-md">
+            <header class="flex items-center justify-between border-b border-outline-variant pb-gutter-sm">
+              <h3 class="font-headline text-headline-md text-on-surface">Educación</h3>
+              <span class="material-symbols-outlined text-tertiary text-[22px]" aria-hidden="true">school</span>
+            </header>
+            <div class="flex flex-col gap-gutter-md">
+              <div class="p-gutter-md rounded bg-surface-container border border-outline-variant flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <h4 class="font-title text-title-md text-on-surface">Universidad Privada del Norte (UPN)</h4>
+                  <span class="font-label text-label-sm text-tertiary tabular-nums shrink-0 whitespace-nowrap">2023 - Act.</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface-variant">Cursando Ingeniería de Sistemas Computacionales (7mo Ciclo)</p>
+              </div>
+              <div class="p-gutter-md rounded bg-surface-container border border-outline-variant flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <h4 class="font-title text-title-md text-on-surface">I.E.S.P. Simón Bolívar</h4>
+                  <span class="font-label text-label-sm text-tertiary tabular-nums shrink-0 whitespace-nowrap">2020 - 2022</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface-variant">Egresada en Electrónica Industrial</p>
+                <a data-url-href="istpSimonBolivar" href="#" target="_blank" rel="noopener noreferrer" class="self-start font-label text-label-sm text-tertiary hover:underline mt-gutter-xs">Ver Diploma de Graduación</a>
+              </div>
+              <div class="p-gutter-md rounded bg-surface-container border border-outline-variant flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <h4 class="font-title text-title-md text-on-surface">I.E.P. La Familia Universal School</h4>
+                  <span class="font-label text-label-sm text-outline tabular-nums shrink-0 whitespace-nowrap">2014 - 2018</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface-variant">Secundaria Completa</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="hud-footer">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg md:px-page-margin flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+        <span class="font-label text-label-sm text-outline">WAYNETECH BATCOMPUTER EDITION // BIANCA ORIHUELA</span>
+        <span class="font-label text-label-sm text-outline tabular-nums">LIMA, PERÚ · <span data-current-year>2026</span></span>
+      </div>
+    </footer>
+  </div>
+
+  <div id="copy-toast" class="hud-toast hidden" role="status" aria-live="polite">
+    <span class="material-symbols-outlined text-secondary text-[18px]" aria-hidden="true">check_circle</span>
+    <span id="copy-toast-text" class="font-label text-label-md">Copiado</span>
+  </div>
+
+  <div id="info-modal" class="hud-modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="hud-modal__box">
+      <div class="hud-modal__header">
+        <div class="flex flex-col gap-1">
+          <span id="modal-eyebrow" class="font-label text-label-sm text-secondary">CREDENCIAL</span>
+          <h3 id="modal-title" class="font-headline text-headline-md text-on-surface">Título</h3>
+        </div>
+        <button type="button" data-close-modal aria-label="Cerrar" class="hud-modal__close">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <p id="modal-body" class="font-body text-body-md text-on-surface-variant"></p>
+      <div class="hud-modal__footer">
+        <button type="button" data-close-modal class="hud-btn px-gutter-lg py-gutter-sm rounded bg-secondary text-on-secondary font-label text-label-md">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./Pagina%202.js"></script>
+</body>
+</html>

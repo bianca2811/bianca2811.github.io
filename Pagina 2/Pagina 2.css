@@ -1,0 +1,58 @@
+@import "../Componente/header/header.css";
+@import "../Componente/footer/footer.css";
+@import "../Componente/botones/botones.css";
+@import "../Componente/modal/modal.css";
+@import "../Componente/toast/toast.css";
+
+:root {
+  --hud-primary: #E2E8F0;
+  --hud-primary-container: #CBD5E1;
+  --hud-on-primary-container: #090A0D;
+  --hud-secondary: #FACC15;
+  --hud-secondary-container: #CA8A04;
+  --hud-on-secondary-container: #FEFCE8;
+  --hud-bg-lowest: #050608;
+  --hud-bg-low: #111318;
+  --hud-bg-card: #181B22;
+  --hud-bg-high: #222630;
+  --hud-border: #272B36;
+  --hud-text: #E2E8F0;
+  --hud-text-muted: #94A3B8;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+.wayne-banner-card {
+  border-top: 2px solid #C084FC;
+}
+
+.filter-btn--active {
+  background-color: var(--hud-secondary) !important;
+  color: #422006 !important;
+  border-color: var(--hud-secondary) !important;
+}
+
+.filter-btn--idle {
+  background-color: var(--hud-bg-low) !important;
+  color: var(--hud-text-muted) !important;
+  border-color: var(--hud-border) !important;
+}
+
+.filter-btn--idle:hover {
+  border-color: var(--hud-secondary) !important;
+  color: var(--hud-secondary) !important;
+}
+
+.project-card--hidden {
+  display: none !important;
+}
