@@ -62,7 +62,7 @@ export const URLS = {
     perfil:
       "https://raw.githubusercontent.com/bianca2811/bianca2811/385fe0aab03b0afb99200325674365e2dad8a177/Perfil.jpg",
     iconoPag1:
-      "https://lh3.googleusercontent.com/aida/ALJJyrBXt60PKcyVrPxRB5fs2wK18DCTQvZOdOgRyHZcHxYrY0GLJyfPci9EMb7LKgsNIK11NKfDIljOQJ8qNCi60FbY8DOnffbEEhnE_Sj9RTxQsccMD2RIY0HNVGlFMF-IuPq9qhWbrUeA5-jkP_qQ4I1NMxsAFzQ9IbNfo8S0Sjv-tZ8BvoJE54Zhwd6FPMTSI-ft5vedxfuqQOHBuxgVzP5jrLq6tQPTh3Dg4RjBpIORuEVucGaBrJRhaczfV-E",
+      "lh3.googleusercontent.com/aida/ALJJyrBXt60PKcyVrPxRB5fs2wK18DCTQvZOdOgRyHZcHxYrY0GLJyfPci9EMb7LKgsNIK11NKfDIljOQJ8qNCi60FbY8DOnffbEEhnE_Sj9RTxQsccMD2RIY0HNVGlFMF-IuPq9qhWbrUeA5-jkP_qQ4I1NMxsAFzQ9IbNfo8S0Sjv-tZ8BvoJE54Zhwd6FPMTSI-ft5vedxfuqQOHBuxgVzP5jrLq6tQPTh3Dg4RjBpIORuEVucGaBrJRhaczfV-E",
     iconoPag2:
       "https://lh3.googleusercontent.com/aida/ALJJyrBWBIK9a9WuxuG8XvCRIZQTAfe6l-w1Zh2NtsQTKlgKyVuUcXzPgENnLo_qDmjDct1a2Jai0OF_xKIvAltSFIpiwJ4ANIY4OrfmmlMzusINO3XgI-W21ACYnaXuziDh-UgSjrTDtsxkmM6SDyY5_r_5O5aGU4wI1r_jJ4Fb0ESnb1cIVmM5dTucQTmYWgjgKyKA_EyV_52K1v-7Z3lAhzJhnR-_6vnzsWhlxTtUN7iwKRqhX6H51P7ZZC0FZJ8",
     iconoPag3:
