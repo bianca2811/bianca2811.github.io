@@ -58,15 +58,15 @@ export const URLS = {
       "https://github.com/bianca2811/bianca2811/blob/385fe0aab03b0afb99200325674365e2dad8a177/Colegio%20Polit%C3%A9cnico%20Nacional%20del%20Callao%20-%20T%C3%A9cnico%20de%20Mantenimiento%20e%20Instalaciones.jpg",
   },
 
-  imagenes: {
-  perfil:
-    "https://raw.githubusercontent.com/bianca2811/bianca2811/385fe0aab03b0afb99200325674365e2dad8a177/Perfil.jpg",
-  iconoPag1:
-    'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="26" stroke="%237DD3FC" stroke-width="3" stroke-dasharray="6 4"/><circle cx="32" cy="32" r="17" stroke="%23F4A8B8" stroke-width="2.5"/><circle cx="32" cy="32" r="9" fill="%230369A1" stroke="%237DD3FC" stroke-width="2"/><circle cx="32" cy="32" r="4" fill="%23F0F9FF"/></svg>',
-  iconoPag2:
-    'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none"><path d="M32 8L52 17V31C52 44.5 43.5 53.5 32 57C20.5 53.5 12 44.5 12 31V17L32 8Z" fill="%231A2030" stroke="%23F4A8B8" stroke-width="2.5"/><path d="M22 33L29 40L42 25" stroke="%237DD3FC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>',
-  iconoPag3:
-    'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none"><rect x="10" y="14" width="44" height="36" rx="5" fill="%230B0E17" stroke="%234ADE80" stroke-width="2.5"/><path d="M20 26L27 32L20 38" stroke="%234ADE80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><line x1="31" y1="38" x2="43" y2="38" stroke="%237DD3FC" stroke-width="3" stroke-linecap="round"/></svg>',
+ imagenes: {
+    perfil:
+      "https://raw.githubusercontent.com/bianca2811/bianca2811/385fe0aab03b0afb99200325674365e2dad8a177/Perfil.jpg",
+    iconoPag1:
+      "https://lh3.googleusercontent.com/aida/ALJJyrBXt60PKcyVrPxRB5fs2wK18DCTQvZOdOgRyHZcHxYrY0GLJyfPci9EMb7LKgsNIK11NKfDIljOQJ8qNCi60FbY8DOnffbEEhnE_Sj9RTxQsccMD2RIY0HNVGlFMF-IuPq9qhWbrUeA5-jkP_qQ4I1NMxsAFzQ9IbNfo8S0Sjv-tZ8BvoJE54Zhwd6FPMTSI-ft5vedxfuqQOHBuxgVzP5jrLq6tQPTh3Dg4RjBpIORuEVucGaBrJRhaczfV-E",
+    iconoPag2:
+      "https://lh3.googleusercontent.com/aida/ALJJyrBWBIK9a9WuxuG8XvCRIZQTAfe6l-w1Zh2NtsQTKlgKyVuUcXzPgENnLo_qDmjDct1a2Jai0OF_xKIvAltSFIpiwJ4ANIY4OrfmmlMzusINO3XgI-W21ACYnaXuziDh-UgSjrTDtsxkmM6SDyY5_r_5O5aGU4wI1r_jJ4Fb0ESnb1cIVmM5dTucQTmYWgjgKyKA_EyV_52K1v-7Z3lAhzJhnR-_6vnzsWhlxTtUN7iwKRqhX6H51P7ZZC0FZJ8",
+    iconoPag3:
+      "https://lh3.googleusercontent.com/aida/ALJJyrDjv5lXY5jp9yWuA-OwRSPnfVQRSYd7Ye7r8wxHjxllcGQ6iuAhEmJFZOHrZA-ioVljyL_PE-JCwCCLocwfxBzkt8w0DVT_l5PbYq45LpGQAaFCNRfl_sXvpBSsS2z1MRgzP3c55ORdr1mNeL-CPnYZl4f1VoKjccSD-wuLjg2MmZvoY5VUmqSQ0qG71VSm-2LZkwBf2aJulwqvU9O9yO_iOvMnpel1ZLwSRPk0iuVGApBkkM28ftY8VVuhLQ",
   },
 
   contacto: {
