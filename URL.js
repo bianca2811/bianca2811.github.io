@@ -66,7 +66,7 @@ export const URLS = {
     iconoPag2:
       "https://lh3.googleusercontent.com/aida/ALJJyrDzHxj4SprCnwdSaGui6vtdiO0z2Z-NUXBonGzga_AMS_snMjIfc4LQCo1tItCwEjLF-jvRCKNoGdI-7eOx1FcSbvvDIJIrRpDA_CWA1Z5iMcmjYn3KUexf42Mt8ydKQk_ynNvhg9ElJdhsf9RMrv93T5JCvzk1Au8FUg4eOWR-YOfdyb5q8LPnIIjgkFMZD5u5WTjYgqJptG-O1pgKpxDDMIOQWB3fmGCcSfuKA5NA3x8Vt49x8Yq3d8OULpI",
     iconoPag3:
-      "https://lh3.googleusercontent.com/aida/ALJJyrDjv5lXY5jp9yWuA-OwRSPnfVQRSYd7Ye7r8wxHjxllcGQ6iuAhEmJFZOHrZA-ioVljyL_PE-JCwCCLocwfxBzkt8w0DVT_l5PbYq45LpGQAaFCNRfl_sXvpBSsS2z1MRgzP3c55ORdr1mNeL-CPnYZl4f1VoKjccSD-wuLjg2MmZvoY5VUmqSQ0qG71VSm-2LZkwBf2aJulwqvU9O9yO_iOvMnpel1ZLwSRPk0iuVGApBkkM28ftY8VVuhLQ",
+      "https://lh3.googleusercontent.com/aida/ALJJyrB98xXGHmNC-DjZCB7fyyQDWuYpKptF99l22a6v5dzOipidu-fN9NVA0aJ50dxtiCItVZvA4udnV10uFShIdsoUyLY2k3m3ag79VOYQNB-sJmTmUMRxEe07wOlahKCY_teKP53re3UK99-iJNOTTHWJHbSFgcFD1E4s3J4mAKNSki9iDXGXSUQokBWqrNeGiD3djvY9TVZFXBzrU6w5D4dp0iXnoPjqU80YncCeD4lIBer2xl82LgpzvOJdzQ",
   },
 
   contacto: {
