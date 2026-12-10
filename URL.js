@@ -64,7 +64,7 @@ export const URLS = {
     iconoPag1:
       "https://lh3.googleusercontent.com/aida/ALJJyrDx_OyNs0nTOIODYajlxs_aLu8n1HL8XFJhktO-f6czpyMalFcGDFF75Ur5E_-81eNxs3f4zfoisTumhXpmzFwzBPRsSqOcyQarCoto-GN0zMo3oobGZ9w7OAFt3fC16PgzpzKxRLC_LksF_u0SUM-8YQKQiiIiUkVdixWfnL21hcJBk_o-dKC1ZqtKkxLzmKSqpJ1Mm6XuCEXG3c3QNt4XZsZWWIGWySrutSJMsmo168Mmm_EM-ThdvTwi9Qc",
     iconoPag2:
-      "https://lh3.googleusercontent.com/aida/ALJJyrBWBIK9a9WuxuG8XvCRIZQTAfe6l-w1Zh2NtsQTKlgKyVuUcXzPgENnLo_qDmjDct1a2Jai0OF_xKIvAltSFIpiwJ4ANIY4OrfmmlMzusINO3XgI-W21ACYnaXuziDh-UgSjrTDtsxkmM6SDyY5_r_5O5aGU4wI1r_jJ4Fb0ESnb1cIVmM5dTucQTmYWgjgKyKA_EyV_52K1v-7Z3lAhzJhnR-_6vnzsWhlxTtUN7iwKRqhX6H51P7ZZC0FZJ8",
+      "https://lh3.googleusercontent.com/aida/ALJJyrDzHxj4SprCnwdSaGui6vtdiO0z2Z-NUXBonGzga_AMS_snMjIfc4LQCo1tItCwEjLF-jvRCKNoGdI-7eOx1FcSbvvDIJIrRpDA_CWA1Z5iMcmjYn3KUexf42Mt8ydKQk_ynNvhg9ElJdhsf9RMrv93T5JCvzk1Au8FUg4eOWR-YOfdyb5q8LPnIIjgkFMZD5u5WTjYgqJptG-O1pgKpxDDMIOQWB3fmGCcSfuKA5NA3x8Vt49x8Yq3d8OULpI",
     iconoPag3:
       "https://lh3.googleusercontent.com/aida/ALJJyrDjv5lXY5jp9yWuA-OwRSPnfVQRSYd7Ye7r8wxHjxllcGQ6iuAhEmJFZOHrZA-ioVljyL_PE-JCwCCLocwfxBzkt8w0DVT_l5PbYq45LpGQAaFCNRfl_sXvpBSsS2z1MRgzP3c55ORdr1mNeL-CPnYZl4f1VoKjccSD-wuLjg2MmZvoY5VUmqSQ0qG71VSm-2LZkwBf2aJulwqvU9O9yO_iOvMnpel1ZLwSRPk0iuVGApBkkM28ftY8VVuhLQ",
   },
