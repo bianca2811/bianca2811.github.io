@@ -6,11 +6,23 @@ import { initModal } from "../Componente/modal/modal.js";
 import { initToast } from "../Componente/toast/toast.js";
 import { initSpiderTransition } from "../Componente/spiderTransition/spiderTransition.js";
 
+function toRawGitHubUrl(url) {
+  if (typeof url !== "string") return url;
+  return url
+    .replace(
+      "https://github.com/bianca2811/bianca2811/blob/",
+      "https://raw.githubusercontent.com/bianca2811/bianca2811/"
+    )
+    .replace(/\?raw=1$/, "");
+}
+
 function applyUrlsFromConfig() {
+  const reconocimientos = URLS.Reconocimiento || URLS.reconocimiento || {};
+
   const iconImg = document.querySelector("[data-url-img='iconoPag2']");
   if (iconImg && URLS.imagenes?.iconoPag2) {
     iconImg.decoding = "async";
-    iconImg.src = URLS.imagenes.iconoPag2;
+    iconImg.src = toRawGitHubUrl(URLS.imagenes.iconoPag2);
   }
 
   document.querySelectorAll("[data-url-cv]").forEach((link) => {
@@ -21,8 +33,8 @@ function applyUrlsFromConfig() {
   });
 
   const linkMap = {
-    patenteUpn: URLS.certificados?.patenteUpn,
-    istpSimonBolivar: URLS.certificados?.istpSimonBolivar,
+    patenteUpn: reconocimientos.patenteUpn || URLS.certificados?.patenteUpn,
+    istpSimonBolivar: reconocimientos.istpSimonBolivar || URLS.certificados?.istpSimonBolivar,
     teleperformance: URLS.constancia?.teleperformance,
     colegioPolitecnico: URLS.constancia?.colegioPolitecnico,
     github: URLS.contacto?.github,
