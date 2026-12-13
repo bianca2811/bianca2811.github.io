@@ -1,10 +1,20 @@
 import { URLS } from "../URL.js";
 
+function toRawGitHubUrl(url) {
+  if (typeof url !== "string") return url;
+  return url
+    .replace(
+      "https://github.com/bianca2811/bianca2811/blob/",
+      "https://raw.githubusercontent.com/bianca2811/bianca2811/"
+    )
+    .replace(/\?raw=1$/, "");
+}
+
 function applyUrlsFromConfig() {
   const iconImg = document.querySelector("[data-url-img='iconoPag3']");
   if (iconImg && URLS?.imagenes?.iconoPag3) {
     iconImg.decoding = "async";
-    iconImg.src = URLS.imagenes.iconoPag3;
+    iconImg.src = toRawGitHubUrl(URLS.imagenes.iconoPag3);
   }
 
   document.querySelectorAll("[data-url-cv]").forEach((link) => {
